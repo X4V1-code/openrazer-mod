@@ -1,0 +1,111 @@
+pylib/docs/_build
+
+# pytest caches
+.pytest_cache/
+
+# Object files
+*.o
+*.do
+*.da
+*.ko
+*.obj
+*.elf
+*.o.d
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# kdevelop files
+.kdev4/*
+*.kdev4
+
+# vim temp files
+*.un~
+*~
+*.swp
+
+# clion files
+cmake-build-debug/*
+compile_commands.json
+
+# Cached/Pre-compiled Python files
+*.pyc
+__pycache__
+
+dist
+.idea
+.project
+.cproject
+*.o.cmd
+*.ko.cmd
+/driver/.tmp_versions
+/driver/Module.symvers
+/driver/modules.order
+/driver/*.mod
+/driver/*.mod.c
+/driver/.*.cmd
+
+# Local builds, package staging and test output
+*.egg-info/
+build/
+.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/tmp/
+debian/openrazer-*/
+debian/python3-openrazer/
+debian/*.debhelper
+debian/*.debhelper.log
+debian/*.substvars
+*.deb
+*.buildinfo
+*.changes
+.coverage
+*.log
+
+# Local device artwork and screenshots lack public redistribution clearance.
+/integrations/polychromatic-custom/screenshots/
+/integrations/polychromatic-custom/polychromatic/controller/assets/blackwidow-v4-pro.jpg
+/integrations/polychromatic-custom/polychromatic/controller/assets/basilisk-35k.png
+/integrations/polychromatic-custom/polychromatic/controller/assets/aether-bars.webp
+
+# User profiles, recordings, pairing state and credentials
+polychromatic-macros.json
+polychromatic-controls.json
+input-remapper-2/
+polychromatic-matter/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.pcap
+*.pcapng
+
+# Upstream project administration belongs to the upstream repository.
+/.github/FUNDING.yml
+/.github/ISSUE_TEMPLATE/00-new-device.yml
+/.github/ISSUE_TEMPLATE/01-support.yml
+/.github/ISSUE_TEMPLATE/config.yml
+/.github/workflows/stale.yml

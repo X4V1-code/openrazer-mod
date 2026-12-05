@@ -1,0 +1,2 @@
+SUBSYSTEM=="misc", KERNEL=="uinput", TAG+="uaccess", OPTIONS+="static_node=uinput"
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="input-remapper Razer Razer BlackWidow V4 Pro forwarded", ATTRS{id/vendor}=="1532", ATTRS{id/product}=="028d", TAG+="uaccess"
