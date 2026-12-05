@@ -1,0 +1,107 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="470" viewBox="0 0 1130 470">
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#29332d"/>
+      <stop offset=".08" stop-color="#141b17"/>
+      <stop offset=".48" stop-color="#080c0a"/>
+      <stop offset=".92" stop-color="#111814"/>
+      <stop offset="1" stop-color="#304238"/>
+    </linearGradient>
+    <linearGradient id="deck" x2="0" y2="1">
+      <stop stop-color="#1b241e"/>
+      <stop offset=".55" stop-color="#0b100d"/>
+      <stop offset="1" stop-color="#151e18"/>
+    </linearGradient>
+    <linearGradient id="rest" x2="0" y2="1">
+      <stop stop-color="#222b25"/>
+      <stop offset=".16" stop-color="#121814"/>
+      <stop offset=".72" stop-color="#0c110e"/>
+      <stop offset="1" stop-color="#28372d"/>
+    </linearGradient>
+    <linearGradient id="dial" x2="1" y2="1">
+      <stop stop-color="#58655b"/>
+      <stop offset=".28" stop-color="#1c2520"/>
+      <stop offset=".72" stop-color="#080b09"/>
+      <stop offset="1" stop-color="#3c4b40"/>
+    </linearGradient>
+    <pattern id="brushed" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 1h8M0 5h8" stroke="#718076" stroke-opacity=".055"/>
+    </pattern>
+    <pattern id="grip" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h3M3 4h3" stroke="#829087" stroke-opacity=".15" stroke-width=".7"/>
+    </pattern>
+    <linearGradient id="lightbar" x2="1">
+      <stop stop-color="#4be882" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#63e88b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#4be882" stop-opacity=".22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sculpted keyboard chassis -->
+  <path d="M53 30 81 20h1002l25 13 7 12v290l-14 16H57l-14-14V46z"
+        fill="url(#case)" stroke="#63e88b" stroke-opacity=".78" stroke-width="2"/>
+  <path d="M57 37h1045v291H57z" fill="url(#deck)" stroke="#050806" stroke-width="2"/>
+  <path d="M57 37h1045v291H57z" fill="url(#brushed)"/>
+  <path d="M64 42h1030v3H64z" fill="#809184" opacity=".22"/>
+  <path d="M65 324h1028" stroke="url(#lightbar)" stroke-width="2"/>
+  <path d="M66 331h1025" stroke="#000" stroke-opacity=".8" stroke-width="3"/>
+
+  <!-- Left macro-key wing -->
+  <path d="M42 96q0-12 12-12h43q10 0 10 11v224q0 11-11 11H54q-12 0-12-12z"
+        fill="#111814" stroke="#47594c" stroke-width="1.5"/>
+  <path d="M47 103h54v220H47z" fill="url(#brushed)" opacity=".8"/>
+  <path d="M43 149h61M43 203h61M43 257h61" stroke="#63e88b" stroke-opacity=".24"/>
+
+  <!-- Dial and rotation controls -->
+  <circle cx="73" cy="68" r="26" fill="#050807" stroke="#65766a" stroke-width="2"/>
+  <circle cx="73" cy="68" r="21" fill="url(#dial)" stroke="#25382b" stroke-width="2"/>
+  <circle cx="73" cy="68" r="15" fill="none" stroke="#87958b" stroke-opacity=".4"/>
+  <path d="M73 48v5m0 30v5m-20-20h5m30 0h5M59 54l4 4m20 20 4 4m0-28-4 4m-20 20-4 4"
+        stroke="#a5b2a8" stroke-opacity=".56" stroke-width="1.4"/>
+  <rect x="20" y="88" width="22" height="28" rx="4" fill="#111814" stroke="#4d6152"/>
+  <rect x="101" y="88" width="24" height="28" rx="4" fill="#111814" stroke="#4d6152"/>
+  <path d="M24 91h14v22H24zm81 0h16v22h-16z" fill="url(#grip)"/>
+
+  <!-- Top media strip and sculpted multifunction roller -->
+  <path d="M918 5h184q8 0 8 8v29H918V13q0-8 8-8z"
+        fill="#101713" stroke="#5b6d60" stroke-width="1.5"/>
+  <path d="M923 9h145v29H923z" fill="#0a0f0c"/>
+  <path d="M925 39h142" stroke="url(#lightbar)" stroke-width="2"/>
+  <circle cx="1086" cy="23" r="18" fill="#050807" stroke="#65766a" stroke-width="1.5"/>
+  <circle cx="1086" cy="23" r="14" fill="url(#dial)" stroke="#25382b" stroke-width="1.5"/>
+  <circle cx="1086" cy="23" r="9" fill="none" stroke="#87958b" stroke-opacity=".5"/>
+  <path d="M1086 10v4m0 18v4m-13-13h4m18 0h4m-22-9 3 3m12 12 3 3m0-18-3 3m-12 12-3 3"
+        stroke="#a5b2a8" stroke-opacity=".65" stroke-width="1"/>
+
+  <!-- Key field: recessed rows and subtle perimeter lighting -->
+  <rect x="104" y="105" width="666" height="229" rx="7" fill="#070a08" stroke="#34443a"/>
+  <path d="M104 105h666v2H104z" fill="#748277" opacity=".35"/>
+  <rect x="773" y="105" width="137" height="229" rx="7" fill="#070a08" stroke="#34443a"/>
+  <rect x="918" y="137" width="190" height="197" rx="7" fill="#070a08" stroke="#34443a"/>
+  <path d="M106 334h1000" stroke="#63e88b" stroke-opacity=".16"/>
+
+  <!-- Key-well illumination visible between the interactive keycaps -->
+  <path d="M108 111h658M108 155h658M108 199h658M108 243h658M108 287h658M108 331h658"
+        stroke="#63e88b" stroke-opacity=".32" stroke-width="1.3"/>
+  <path d="M777 111h130M777 155h130M777 199h130M777 243h130M777 287h130M777 331h130"
+        stroke="#63e88b" stroke-opacity=".28" stroke-width="1.3"/>
+  <path d="M922 111h182M922 155h182M922 199h182M922 243h182M922 287h182M922 331h182"
+        stroke="#63e88b" stroke-opacity=".28" stroke-width="1.3"/>
+
+  <!-- Wrist rest with stitched edge, soft-touch panels and logo -->
+  <path d="M53 353h1048q13 0 13 12v67q0 12-13 12H54q-12 0-12-12v-67q0-12 11-12z"
+        fill="url(#rest)" stroke="#526358" stroke-width="1.5"/>
+  <path d="M58 360h1037v3H58z" fill="#8a998e" opacity=".16"/>
+  <path d="M58 365h1038v67H58z" fill="url(#grip)" opacity=".72"/>
+  <path d="M64 370v54m1026-54v54" stroke="#728176" stroke-opacity=".32" stroke-dasharray="2 4"/>
+  <path d="M81 439h992" stroke="url(#lightbar)" stroke-opacity=".4" stroke-width="1.5"/>
+  <text x="565" y="406" fill="#829489" fill-opacity=".72" font-family="sans-serif"
+        font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle">BLACKWIDOW V4 PRO</text>
+  <path d="M550 417h30" stroke="#63e88b" stroke-opacity=".5" stroke-width="1.5"/>
+
+  <!-- Case feet -->
+  <path d="M69 30v-7q0-4 4-4h39v5H77v6m965 0v-6h-35v-5h42q4 0 4 4v7"
+        fill="#36443a" stroke="#77847b" stroke-opacity=".5"/>
+  <path d="M47 314h8v20h-8m1051-20h8v20h-8" fill="#29372e"/>
+</svg>

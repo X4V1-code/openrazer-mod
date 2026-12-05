@@ -1,0 +1,592 @@
+[
+  {
+    "number": 1,
+    "name": "Esc",
+    "symbol": "KEY_ESC"
+  },
+  {
+    "number": 2,
+    "name": "F1",
+    "symbol": "KEY_F1"
+  },
+  {
+    "number": 3,
+    "name": "F2",
+    "symbol": "KEY_F2"
+  },
+  {
+    "number": 4,
+    "name": "F3",
+    "symbol": "KEY_F3"
+  },
+  {
+    "number": 5,
+    "name": "F4",
+    "symbol": "KEY_F4"
+  },
+  {
+    "number": 6,
+    "name": "F5",
+    "symbol": "KEY_F5"
+  },
+  {
+    "number": 7,
+    "name": "F6",
+    "symbol": "KEY_F6"
+  },
+  {
+    "number": 8,
+    "name": "F7",
+    "symbol": "KEY_F7"
+  },
+  {
+    "number": 9,
+    "name": "F8",
+    "symbol": "KEY_F8"
+  },
+  {
+    "number": 10,
+    "name": "F9",
+    "symbol": "KEY_F9"
+  },
+  {
+    "number": 11,
+    "name": "F10",
+    "symbol": "KEY_F10"
+  },
+  {
+    "number": 12,
+    "name": "F11",
+    "symbol": "KEY_F11"
+  },
+  {
+    "number": 13,
+    "name": "F12",
+    "symbol": "KEY_F12"
+  },
+  {
+    "number": 14,
+    "name": "Print Screen",
+    "symbol": "KEY_SYSRQ"
+  },
+  {
+    "number": 15,
+    "name": "Scroll Lock",
+    "symbol": "KEY_SCROLLLOCK"
+  },
+  {
+    "number": 16,
+    "name": "Pause / Break",
+    "symbol": "KEY_PAUSE"
+  },
+  {
+    "number": 17,
+    "name": "` ~",
+    "symbol": "KEY_GRAVE"
+  },
+  {
+    "number": 18,
+    "name": "1 !",
+    "symbol": "KEY_1"
+  },
+  {
+    "number": 19,
+    "name": "2 @",
+    "symbol": "KEY_2"
+  },
+  {
+    "number": 20,
+    "name": "3 #",
+    "symbol": "KEY_3"
+  },
+  {
+    "number": 21,
+    "name": "4 $",
+    "symbol": "KEY_4"
+  },
+  {
+    "number": 22,
+    "name": "5 %",
+    "symbol": "KEY_5"
+  },
+  {
+    "number": 23,
+    "name": "6 ^",
+    "symbol": "KEY_6"
+  },
+  {
+    "number": 24,
+    "name": "7 &",
+    "symbol": "KEY_7"
+  },
+  {
+    "number": 25,
+    "name": "8 *",
+    "symbol": "KEY_8"
+  },
+  {
+    "number": 26,
+    "name": "9 (",
+    "symbol": "KEY_9"
+  },
+  {
+    "number": 27,
+    "name": "0 )",
+    "symbol": "KEY_0"
+  },
+  {
+    "number": 28,
+    "name": "- _",
+    "symbol": "KEY_MINUS"
+  },
+  {
+    "number": 29,
+    "name": "= +",
+    "symbol": "KEY_EQUAL"
+  },
+  {
+    "number": 30,
+    "name": "Backspace",
+    "symbol": "KEY_BACKSPACE"
+  },
+  {
+    "number": 31,
+    "name": "Tab",
+    "symbol": "KEY_TAB"
+  },
+  {
+    "number": 32,
+    "name": "Q",
+    "symbol": "KEY_Q"
+  },
+  {
+    "number": 33,
+    "name": "W",
+    "symbol": "KEY_W"
+  },
+  {
+    "number": 34,
+    "name": "E",
+    "symbol": "KEY_E"
+  },
+  {
+    "number": 35,
+    "name": "R",
+    "symbol": "KEY_R"
+  },
+  {
+    "number": 36,
+    "name": "T",
+    "symbol": "KEY_T"
+  },
+  {
+    "number": 37,
+    "name": "Y",
+    "symbol": "KEY_Y"
+  },
+  {
+    "number": 38,
+    "name": "U",
+    "symbol": "KEY_U"
+  },
+  {
+    "number": 39,
+    "name": "I",
+    "symbol": "KEY_I"
+  },
+  {
+    "number": 40,
+    "name": "O",
+    "symbol": "KEY_O"
+  },
+  {
+    "number": 41,
+    "name": "P",
+    "symbol": "KEY_P"
+  },
+  {
+    "number": 42,
+    "name": "[ {",
+    "symbol": "KEY_LEFTBRACE"
+  },
+  {
+    "number": 43,
+    "name": "] }",
+    "symbol": "KEY_RIGHTBRACE"
+  },
+  {
+    "number": 44,
+    "name": "\\ |",
+    "symbol": "KEY_BACKSLASH"
+  },
+  {
+    "number": 45,
+    "name": "Caps Lock",
+    "symbol": "KEY_CAPSLOCK"
+  },
+  {
+    "number": 46,
+    "name": "A",
+    "symbol": "KEY_A"
+  },
+  {
+    "number": 47,
+    "name": "S",
+    "symbol": "KEY_S"
+  },
+  {
+    "number": 48,
+    "name": "D",
+    "symbol": "KEY_D"
+  },
+  {
+    "number": 49,
+    "name": "F",
+    "symbol": "KEY_F"
+  },
+  {
+    "number": 50,
+    "name": "G",
+    "symbol": "KEY_G"
+  },
+  {
+    "number": 51,
+    "name": "H",
+    "symbol": "KEY_H"
+  },
+  {
+    "number": 52,
+    "name": "J",
+    "symbol": "KEY_J"
+  },
+  {
+    "number": 53,
+    "name": "K",
+    "symbol": "KEY_K"
+  },
+  {
+    "number": 54,
+    "name": "L",
+    "symbol": "KEY_L"
+  },
+  {
+    "number": 55,
+    "name": "; :",
+    "symbol": "KEY_SEMICOLON"
+  },
+  {
+    "number": 56,
+    "name": "' \"",
+    "symbol": "KEY_APOSTROPHE"
+  },
+  {
+    "number": 57,
+    "name": "Enter",
+    "symbol": "KEY_ENTER"
+  },
+  {
+    "number": 58,
+    "name": "Left Shift",
+    "symbol": "KEY_LEFTSHIFT"
+  },
+  {
+    "number": 59,
+    "name": "Z",
+    "symbol": "KEY_Z"
+  },
+  {
+    "number": 60,
+    "name": "X",
+    "symbol": "KEY_X"
+  },
+  {
+    "number": 61,
+    "name": "C",
+    "symbol": "KEY_C"
+  },
+  {
+    "number": 62,
+    "name": "V",
+    "symbol": "KEY_V"
+  },
+  {
+    "number": 63,
+    "name": "B",
+    "symbol": "KEY_B"
+  },
+  {
+    "number": 64,
+    "name": "N",
+    "symbol": "KEY_N"
+  },
+  {
+    "number": 65,
+    "name": "M",
+    "symbol": "KEY_M"
+  },
+  {
+    "number": 66,
+    "name": ", <",
+    "symbol": "KEY_COMMA"
+  },
+  {
+    "number": 67,
+    "name": ". >",
+    "symbol": "KEY_DOT"
+  },
+  {
+    "number": 68,
+    "name": "/ ?",
+    "symbol": "KEY_SLASH"
+  },
+  {
+    "number": 69,
+    "name": "Right Shift",
+    "symbol": "KEY_RIGHTSHIFT"
+  },
+  {
+    "number": 70,
+    "name": "Left Ctrl",
+    "symbol": "KEY_LEFTCTRL"
+  },
+  {
+    "number": 71,
+    "name": "Left Windows / Super",
+    "symbol": "KEY_LEFTMETA"
+  },
+  {
+    "number": 72,
+    "name": "Left Alt",
+    "symbol": "KEY_LEFTALT"
+  },
+  {
+    "number": 73,
+    "name": "Space",
+    "symbol": "KEY_SPACE"
+  },
+  {
+    "number": 74,
+    "name": "Right Alt",
+    "symbol": "KEY_RIGHTALT"
+  },
+  {
+    "number": 75,
+    "name": "Fn",
+    "symbol": null
+  },
+  {
+    "number": 76,
+    "name": "Menu",
+    "symbol": "KEY_COMPOSE"
+  },
+  {
+    "number": 77,
+    "name": "Right Ctrl",
+    "symbol": "KEY_RIGHTCTRL"
+  },
+  {
+    "number": 78,
+    "name": "Insert",
+    "symbol": "KEY_INSERT"
+  },
+  {
+    "number": 79,
+    "name": "Home",
+    "symbol": "KEY_HOME"
+  },
+  {
+    "number": 80,
+    "name": "Page Up",
+    "symbol": "KEY_PAGEUP"
+  },
+  {
+    "number": 81,
+    "name": "Delete",
+    "symbol": "KEY_DELETE"
+  },
+  {
+    "number": 82,
+    "name": "End",
+    "symbol": "KEY_END"
+  },
+  {
+    "number": 83,
+    "name": "Page Down",
+    "symbol": "KEY_PAGEDOWN"
+  },
+  {
+    "number": 84,
+    "name": "↑",
+    "symbol": "KEY_UP"
+  },
+  {
+    "number": 85,
+    "name": "←",
+    "symbol": "KEY_LEFT"
+  },
+  {
+    "number": 86,
+    "name": "↓",
+    "symbol": "KEY_DOWN"
+  },
+  {
+    "number": 87,
+    "name": "→",
+    "symbol": "KEY_RIGHT"
+  },
+  {
+    "number": 88,
+    "name": "num",
+    "symbol": "KEY_NUMLOCK"
+  },
+  {
+    "number": 89,
+    "name": "Numpad /",
+    "symbol": "KEY_KPSLASH"
+  },
+  {
+    "number": 90,
+    "name": "Numpad *",
+    "symbol": "KEY_KPASTERISK"
+  },
+  {
+    "number": 91,
+    "name": "Numpad -",
+    "symbol": "KEY_KPMINUS"
+  },
+  {
+    "number": 92,
+    "name": "Numpad 7",
+    "symbol": "KEY_KP7"
+  },
+  {
+    "number": 93,
+    "name": "Numpad 8",
+    "symbol": "KEY_KP8"
+  },
+  {
+    "number": 94,
+    "name": "Numpad 9",
+    "symbol": "KEY_KP9"
+  },
+  {
+    "number": 95,
+    "name": "Numpad 4",
+    "symbol": "KEY_KP4"
+  },
+  {
+    "number": 96,
+    "name": "Numpad 5",
+    "symbol": "KEY_KP5"
+  },
+  {
+    "number": 97,
+    "name": "Numpad 6",
+    "symbol": "KEY_KP6"
+  },
+  {
+    "number": 98,
+    "name": "Numpad 1",
+    "symbol": "KEY_KP1"
+  },
+  {
+    "number": 99,
+    "name": "Numpad 2",
+    "symbol": "KEY_KP2"
+  },
+  {
+    "number": 100,
+    "name": "Numpad 3",
+    "symbol": "KEY_KP3"
+  },
+  {
+    "number": 101,
+    "name": "Numpad 0",
+    "symbol": "KEY_KP0"
+  },
+  {
+    "number": 102,
+    "name": "Numpad .",
+    "symbol": "KEY_KPDOT"
+  },
+  {
+    "number": 103,
+    "name": "Numpad +",
+    "symbol": "KEY_KPPLUS"
+  },
+  {
+    "number": 104,
+    "name": "Numpad Enter",
+    "symbol": "KEY_KPENTER"
+  },
+  {
+    "number": 105,
+    "name": "M1",
+    "symbol": "KEY_F13"
+  },
+  {
+    "number": 106,
+    "name": "M2",
+    "symbol": "KEY_F14"
+  },
+  {
+    "number": 107,
+    "name": "M3",
+    "symbol": "KEY_F15"
+  },
+  {
+    "number": 108,
+    "name": "M4",
+    "symbol": "KEY_F16"
+  },
+  {
+    "number": 109,
+    "name": "M5",
+    "symbol": "KEY_F17"
+  },
+  {
+    "number": 110,
+    "name": "Side Macro Button 1 (top)",
+    "symbol": "KEY_F18"
+  },
+  {
+    "number": 111,
+    "name": "Side Macro Button 2 (middle)",
+    "symbol": "KEY_F19"
+  },
+  {
+    "number": 112,
+    "name": "Side Macro Button 3 (bottom)",
+    "symbol": "KEY_F20"
+  },
+  {
+    "number": 113,
+    "name": "Previous Track",
+    "symbol": "KEY_PREVIOUSSONG"
+  },
+  {
+    "number": 114,
+    "name": "Play / Pause",
+    "symbol": "KEY_PLAYPAUSE"
+  },
+  {
+    "number": 115,
+    "name": "Next Track",
+    "symbol": "KEY_NEXTSONG"
+  },
+  {
+    "number": 116,
+    "name": "Mute / Unmute",
+    "symbol": "KEY_MUTE"
+  },
+  {
+    "number": 117,
+    "name": "Razer Command Dial",
+    "symbol": "KEY_F24"
+  },
+  {
+    "number": 118,
+    "name": "Multifunction Roller",
+    "symbol": null
+  }
+]
